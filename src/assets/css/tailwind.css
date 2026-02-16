@@ -1,9 +1,0 @@
-@import "tailwindcss";
-
-@theme {
-  --color-transparent: transparent;
-  --color-current: currentColor;
-  --color-primary: #34b7eb;
-  --color-black: #000000;
-  --color-white: #FFFFFF;
-}
