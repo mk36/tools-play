@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 // https://vite.dev/config/
 export default defineConfig({
-   base: '/tools-play',
+   base: './tools-play',
   plugins: [vue(), tailwindcss()],
     resolve: {
     alias: {
